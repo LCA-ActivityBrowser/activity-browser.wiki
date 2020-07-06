@@ -55,7 +55,22 @@ users.
 
 ## Creating a calculation setup
 
-TODO
+A calculation setup is the base of most of the features and functionality of
+the Activity Browser, creating one is likely the second step to take after
+importing or preparing some data.
+
+You can find the `LCA Setup` tab on the right side of the window, opening it will
+show a number of buttons and a drop-down menu at the top. A new calculation setup
+can be created by clicking the `New` button. 
+
+After creating a new calculation setup you can drag-and-drop activities
+(technosphere processes) from their database list (Accessed by double-clicking
+on any database name) into the 'Functional units' table. Impact categories can
+be dragged-and-dropped from their list under the 'Impact Categories' tab into
+the 'Impact categories' table for the setup.
+
+Once a calculation setup contains at **least** one functional unit and one impact
+category, it can be used to run calculations.
 
 ## Editing processes
 
