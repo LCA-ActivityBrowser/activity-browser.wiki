@@ -11,7 +11,46 @@ This page aims to explain how to get started using the Activity Browser to impor
 
 ## Importing data
 
-TODO
+When starting in a new project the first thing to import is the 'default data',
+this data consists of the `biosphere3` database and a large amount of pre-made
+`Impact Categories` (Viewable in the 'Impact Categories' tab on the left).
+The button `Add default data (biosphere flows and impact categories)` will add
+these to the project.
+
+After this is done it becomes possible to create and import databases through the `New`
+and `Import` buttons next to the 'Databases:' header.
+
+With 'New' you can create a completely empty database with any given name and
+enter your own data as desired.
+
+Clicking 'Import' will open a new window that will allow you to select how you
+want to import data into brightway (and by extension, the Activity Browser).
+There are three main options: 'Ecoinvent', 'Forwast' and 'Local', see below for
+an in-depth explanation of these options.
+
+1. [Ecoinvent](https://www.ecoinvent.org/), a well-known and expansive life cycle inventory database.
+    * Download by login: This option will ask for a username and password and
+    will use these to attempt to login to the ecoinvent website. If this
+    succeeds you will be able to download the versions and kinds that are
+    available to the licence the username and password has.
+    * Local 7z-archive: This option expects that you have downloaded a version
+    of ecoinvent from their website before and will attempt to extract the
+    selected archive and import the data from there.
+    * Local directory: This option will directly read `ecospold2`
+    [format](https://www.ecoinvent.org/data-provider/data-provider-toolkit/ecospold2/ecospold2.html)
+    type files from the given directory and will attempt to import the data.
+      * Do note that this option will actually work with any other kind of dataset,
+      as long as it is using the ecospold2 format.
+2. [Forwast](https://lca-net.com/projects/show/forwast/), a publicly available
+dataset focussing on material stocks and waste amounts for the EU. Selecting
+this option will download the FORWAST dataset and import it into the project.
+3. Local brightway file ([BW2Package](https://2.docs.brightway.dev/technical/bw2io.html#bw2package)).
+This option allows for the import of databases previously exported from
+brightway, allowing for a straightforward way of sharing datasets between
+users.
+    * There are some validation steps when attempting to import data this way
+    and in the future these will be extended in an attempt to make this method
+    of database importing a lot more flexible to use.
 
 ## Creating a calculation setup
 
