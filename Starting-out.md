@@ -12,7 +12,8 @@ This page aims to explain how to get started using the Activity Browser to impor
 ## Importing data
 
 When starting in a new project the first thing to import is the 'default data',
-this data consists of the `biosphere3` database and a large amount of pre-made
+this data consists of the `biosphere3` database which contains a number of
+ standardized biosphere flows and a large amount of pre-made
 `Impact Categories` (Viewable in the 'Impact Categories' tab on the left).
 The button `Add default data (biosphere flows and impact categories)` will add
 these to the project.
