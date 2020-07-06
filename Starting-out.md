@@ -74,7 +74,31 @@ category, it can be used to run calculations.
 
 ## Editing processes
 
-TODO
+Sometimes you want to quickly change a process to see what kind of influence some
+exchange has on the impact assessment of that functional unit, or to see if
+this change has some effect on the impact assessments of other downstream processes.
+
+Editing an activity can be done **only** when the database it belongs to is
+not in `read-only` mode, this mode is individually toggleable by clicking on
+the check-mark for the database in the databases table on the left side.
+**Take note however:** making an edit to any activity in a database will
+mark that database as 'dirty', but it won't keep track of the changes themselves.
+Keep this in mind when working with datasets such as Ecoinvent.
+
+Editing an activity inside the activity browser is possible when viewing its
+details. Activity details can be seen by double-clicking on any _technosphere_
+activity (ie. process) in a database, this will open the `Activity Details` tab
+on the right side of the window. After opening the details view of an activity,
+actually editing it requires checking the `Edit Activity` check-box inside the
+tab.
+
+It is possible to change a number of things about an activity: the `location`
+an activity occurs in, the `unit` of measurement for the product it produces,
+even the `product name` can be altered.
+
+Note that for the technosphere inputs and biosphere flows only the `amount` and
+`formula` fields can be edited, this is because only these fields have an
+actual effect on the assessment calculation.
 
 ## Creating parameters
 
