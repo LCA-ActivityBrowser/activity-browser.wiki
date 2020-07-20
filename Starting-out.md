@@ -139,12 +139,39 @@ that this __is__ the case, the `Delete` option will be grayed out.
 
 ### Activity Parameters
 
-_TODO_
+Where project parameters can be used by any formula anywhere in the project,
+activity parameters are a lot more narrow in scope. These parameters are made
+to target the specific exchanges that exist within the activity that is
+parameterized.
 
-1. From Parameter Tab.
+There are some rules for activity parameters:
 
-    _TODO_
+* Multiple parameters can be created for one activity.
 
-2. From Activity Detail tab.
+* Exchanges for activity B __cannot__ use parameters created for activity A.
 
-    _TODO_
+* Activity parameters must have a unique name __within__ the 'group' of the
+  related activity. Two parameters on __different__ activities can have the
+  same name.
+
+* If a project parameter and an activity parameter share a name, the activity
+  parameter will be preferred if that name is used in a formula for one of the
+  exchanges.
+
+In the Activity Browser activity parameters can be created in two ways:
+
+1. The first way is through dragging-and-dropping activities from the activities
+  table on the left side into the activity parameters table on the right side.
+  This allows for an easy way of parameterizing multiple activities at once.
+  However, the user still has to go into each activity (by way of the Activity
+  Detail tab) and parameterize the relevant exchanges.
+
+2. The second way is through directly parameterizing exchanges within the Activity
+  Detail tab (by editing the _formula_ field). As soon as an exchange formula is
+  stored, the Activity Browser will generate a new activity parameter for the 
+  related activity.
+
+Activity parameters can be `Renamed` and `Deleted` through right-clicking the
+parameter, much the same as project parameters. Additionally, the Activity
+Detail tab can be opened for the parameterized activity by way of the
+`Open activities` option.
