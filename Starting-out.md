@@ -102,4 +102,49 @@ actual effect on the assessment calculation.
 
 ## Creating parameters
 
-TODO
+Parameters are [special objects in Brightway](https://2.docs.brightway.dev/intro.html#parameterized-datasets)
+that allow users to create incredibly complex systems of interlocking parts.
+
+What parameters actually do is store a _value_ and allow recalculation of that
+value through a _formula_. While there are technically three layers of
+parameters (`Project`, `Database` and `Activity`), the AB encourages users to
+only use two (`Project` and `Activity`).
+
+Note that each parameter has a _name_ which is unique  within their 'group'.
+So project parameters have unique names within the project and activity
+parameters have names unique within their 'group'. The Activity Browser will
+strongly enforce this uniqueness and won't allow name changes if a conflict
+exists.
+
+The reason for this uniqueness is that a parameter _name_ can be used in
+_formulas_ to insert the _value_ of that parameter at that specific place
+in the _formula_.
+
+### Project parameters
+
+A new project parameter can be created by clicking the `New` button next
+to the 'Project' label. A default name is assigned to this parameter which
+can later be altered (renaming) by right-clicking on the parameter and
+selecting the `Rename parameter` option from the drop-down menu that opens.
+
+Both the _amount_ and _formula_ fields can be edited by double-clicking
+in them, though keep in mind that the _formula_ field has precedence when
+determining the _amount_ of the parameter.
+
+Finally, a (project) parameter can be deleted by right-clicking on the
+parameter and selecting the `Delete parameter` option from the drop-down
+menu. Do note however that a parameter can __only__ be deleted if it is
+not being used in any other _formula_ field, if the Activity Browser finds
+that this __is__ the case, the `Delete` option will be grayed out.
+
+### Activity Parameters
+
+_TODO_
+
+1. From Parameter Tab.
+
+    _TODO_
+
+2. From Activity Detail tab.
+
+    _TODO_
