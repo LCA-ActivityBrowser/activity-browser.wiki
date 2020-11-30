@@ -65,11 +65,11 @@ can be created by clicking the `New` button.
 
 After creating a new calculation setup you can drag-and-drop activities
 (technosphere processes) from their database list (Accessed by double-clicking
-on any database name) into the 'Functional units' table. Impact categories can
+on any database name) into the 'Reference Flows' table. Impact categories can
 be dragged-and-dropped from their list under the 'Impact Categories' tab into
 the 'Impact categories' table for the setup.
 
-Once a calculation setup contains at **least** one functional unit and one impact
+Once a calculation setup contains at **least** one reference flow and one impact
 category, it can be used to run calculations.
 
 ## Editing processes
