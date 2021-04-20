@@ -59,9 +59,9 @@ users.
 
 ## Creating a calculation setup
 
-A calculation setup is the base of most of the features and functionality of
-the Activity Browser, creating one is likely the second step to take after
-importing or preparing some data.
+A calculation setup needs to be created in order to do LCA calculations. 
+
+![Calculation Setup](https://user-images.githubusercontent.com/33026150/115353679-177cab00-a1b9-11eb-920e-ac2f1c2c690f.jpg)
 
 You can find the `LCA Setup` tab on the right side of the window, opening it will
 show a number of buttons and a drop-down menu at the top. A new calculation setup
@@ -73,8 +73,7 @@ on any database name) into the 'Reference Flows' table. Impact categories can
 be dragged-and-dropped from their list under the 'Impact Categories' tab into
 the 'Impact categories' table for the setup.
 
-Once a calculation setup contains at **least** one reference flow and one impact
-category, it can be used to run calculations.
+A minimum LCA setup consists of 1 reference flow and 1 impact category. 
 
 ## Editing processes
 
