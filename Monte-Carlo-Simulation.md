@@ -7,7 +7,7 @@ In the Activity Browser, Monte Carlo Simulation can be used. The **steps **for t
 
 * Here the users needs to specify the number of **iterations** (we recommend to start with at least 100). 
 * A **random seed** can be determined, which can be used to reproduce the same random values again. 
-* Finally, the user interface provides the option for **including or excluding uncertainty information **at the level of the technology matrix (technosphere), the interventions matrix (biosphere), the characterization factors, and parameters (if any have been defined by the practitioner). 
+* Finally, the user interface provides the option for **including or excluding uncertainty information** at the level of the technology matrix (technosphere), the interventions matrix (biosphere), the characterization factors, and parameters (if any have been defined by the practitioner). 
 
 ![Monte Carlo Simulation](https://user-images.githubusercontent.com/33026150/115353678-16e41480-a1b9-11eb-962e-9df0c7869d69.jpg)
 
