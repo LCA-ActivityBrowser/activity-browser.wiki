@@ -1,7 +1,7 @@
 ## Overview
 Global Sensitivity Analysis (GSA) is a family of methods that aim to determine which input variables are contributing the most to variations in the outcome of a stochastic model. In the context of Life Cycle Assessment (LCA), this means that GSA aims at identifying those variables (e.g. economic flows, environmental flows, characterization factors, or parameters) that due to their uncertainty distributions affect LCA results most. This provides the LCA practitioner with a shortlist of important variables for his model. For some of these variables, it may be possible to collect additional data to reduce uncertainties, which may then reduce the overall uncertainties of the LCA results. 
  
-The AB implements the delta-moment independent method to calculate the global sensitivities. The approach is described in detail in our scientific paper: Cucurachi et al., submitted (a link to the publication will be posted here once it has been accepted). Our implementation uses the Sensitivity Analysis Library [SALib](https://github.com/SALib/SALib).
+The **AB implements the delta-moment independent method** to calculate the global sensitivities. The approach is described in detail in our [scientific paper](https://onlinelibrary.wiley.com/doi/10.1111/jiec.13194). Our implementation uses the Sensitivity Analysis Library [SALib](https://github.com/SALib/SALib).
 
 Here we describe the basic steps for performing GSA with the Activity Browser. 
 
